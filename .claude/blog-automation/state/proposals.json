@@ -462,5 +462,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-11-28-the-less-i-knew-the-surer-i-was.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-11-29-more-options-fewer-choices",
+    "date": "2026-11-29",
+    "slug": "more-options-fewer-choices",
+    "title": "More options, fewer choices.",
+    "section": "opinions",
+    "threadId": "1a22641ceb4e06dc",
+    "messageId": "1a22641ceb4e06dc",
+    "draftPath": ".claude/blog-automation/drafts/2026-11-29-more-options-fewer-choices.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
