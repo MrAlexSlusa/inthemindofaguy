@@ -475,5 +475,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-11-29-more-options-fewer-choices.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-11-30-the-last-stamps-go-faster",
+    "date": "2026-11-30",
+    "slug": "the-last-stamps-go-faster",
+    "title": "The last stamps go faster.",
+    "section": "opinions",
+    "threadId": "1a22b68b856f7ddd",
+    "messageId": "1a22b68b856f7ddd",
+    "draftPath": ".claude/blog-automation/drafts/2026-11-30-the-last-stamps-go-faster.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
