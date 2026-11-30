@@ -389,8 +389,9 @@
     "threadId": "1a2075b5ee732afc",
     "messageId": "1a2075b5ee732afc",
     "draftPath": ".claude/blog-automation/drafts/2026-11-23-the-number-is-not-the-money.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-11-30T16:45:59.481Z"
   },
   {
     "id": "2026-11-24-mine-is-worth-more",
