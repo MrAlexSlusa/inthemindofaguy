@@ -498,8 +498,11 @@
     "threadId": "1a2308ee3d827553",
     "messageId": "1a2308ee3d827553",
     "draftPath": ".claude/blog-automation/drafts/2026-12-01-future-me-always-picks-the-fruit.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "published",
+    "revisions": 0,
+    "publishedAt": "2026-12-02T19:25:38.095Z",
+    "url": "https://mralexslusa.github.io/inthemindofaguy/opinions/future-me-always-picks-the-fruit/",
+    "commit": "2b55d1da852fa4516f59eedddd2b0c93180c63f0"
   },
   {
     "id": "2026-12-02-the-price-is-not-the-gift",
