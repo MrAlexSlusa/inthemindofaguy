@@ -513,7 +513,11 @@
     "threadId": "1a235b492bf09afb",
     "messageId": "1a235b492bf09afb",
     "draftPath": ".claude/blog-automation/drafts/2026-12-02-the-price-is-not-the-gift.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "published",
+    "revisions": 0,
+    "approvedReply": "da",
+    "publishedAt": "2026-12-02T20:18:52.953Z",
+    "url": "https://mralexslusa.github.io/inthemindofaguy/opinions/the-price-is-not-the-gift/",
+    "commit": "548524052406ca08a260b7cb6091ff9d3a2d0a69"
   }
 ]
