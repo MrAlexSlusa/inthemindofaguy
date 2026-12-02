@@ -500,5 +500,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-01-future-me-always-picks-the-fruit.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-02-the-price-is-not-the-gift",
+    "date": "2026-12-02",
+    "slug": "the-price-is-not-the-gift",
+    "title": "The price is not the gift.",
+    "section": "opinions",
+    "threadId": "1a235b492bf09afb",
+    "messageId": "1a235b492bf09afb",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-02-the-price-is-not-the-gift.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
