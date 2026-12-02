@@ -48,6 +48,12 @@ export const home = {
   // deliberate: { date, title, meta, href }.
   latest: [
     {
+      date: '1 Dec 2026',
+      title: 'Future me always picks the fruit',
+      meta: 'opinions · time, choices',
+      href: '/opinions/future-me-always-picks-the-fruit/'
+    },
+    {
       date: '26 Nov 2026',
       title: 'The money is already gone',
       meta: 'opinions · money, sunk costs',
@@ -58,12 +64,6 @@ export const home = {
       title: 'Nobody is watching that closely',
       meta: 'opinions · attention, embarrassment',
       href: '/opinions/nobody-is-watching-that-closely/'
-    },
-    {
-      date: '24 Nov 2026',
-      title: 'Mine is worth more',
-      meta: 'opinions · money, ownership',
-      href: '/opinions/mine-is-worth-more/'
     }
   ],
   // Set to { quote, attribution } to bring back the purple pinned card.
@@ -82,6 +82,32 @@ export const opinionsIndex = {
 //          inverted?, body: [paragraphs] }
 // Newest first. `inverted: true` puts the essay on the dark purple band.
 export const opinions = [
+  {
+    "number": "23",
+    "slug": "future-me-always-picks-the-fruit",
+    "title": "Future me always picks the fruit.",
+    "titleHtml": "Future me always picks <span class=\"mark\">the fruit</span>.",
+    "dek": "$15 now or $20 in a month? Waiting a month felt like 345% a year, waiting ten years only 19%. Why we choose so well for later and so badly for now.",
+    "date": "dec 2026",
+    "readTime": "6 min read",
+    "eyebrow": "23 · dec 2026 · 6 min",
+    "inverted": false,
+    "body": [
+      "“Today’s me makes the promises. Tomorrow’s me has to keep them.”",
+      "Have you ever asked yourself why the person you make plans for is always better than the person who has to do them? Today is Tuesday, the 1st of December, and there are 31 days left in 2026. This is the month when everybody starts writing the list for next year - read more, sleep more, spend less, go to the gym. And the person on that list is amazing. He wakes up early, he eats well, he never opens the phone in bed. The only problem is that I have never met him. So the question is: <strong>why do we choose so well for later and so badly for now?</strong> Let’s start from the beginning.",
+      "The thing I want to look at has a name in economics, <strong>present bias</strong>, and the idea behind it is called <strong>hyperbolic discounting</strong>. The short version is: something now feels much more valuable than the same thing later, and the difference is biggest when the “now” is really now. I met it without the name in my review of “Atomic Habits”, in the voice that says “you can do it tomorrow”. And I met it again in “The Psychology of Money”, a book that is mostly about people who were able to wait. Today I want to understand why waiting is so easy to plan and so hard to do.",
+      "Firstly, let’s split the title in two, the way I like to do. “Future me” and “the fruit”. “Future me” is the person I make decisions for when I plan - he is calm, he is not hungry, he is not tired, and most importantly, he is not here. “The fruit” is the healthy choice, the one that is good later and a bit boring now. When I decide for future me, the fruit is easy, because I do not have to eat it today. <u>Every plan is easy as long as the person who has to do it is somebody else.</u>",
+      "And this is not only my feeling. In 1998, two researchers, <strong>Daniel Read</strong> and <strong>Barbara van Leeuwen</strong>, published a study with a very honest title: “Predicting Hunger: The Effects of Appetite and Delay on Choice”. People had to choose a snack - fruit, like apples and bananas, or things like chocolate bars and crisps. Some of them chose in advance, for a snack they would get a week later. When they had to choose for right now, they picked far more unhealthy snacks than when the snack was a week away. And there is a second part I like even more: the people who were hungry while choosing picked more junk food even for the next week. So <u>the person choosing for the future is still the person you are right now</u>.",
+      "Secondly, let’s do the arithmetic, because this is where it becomes really strange. In 1981, <strong>Richard Thaler</strong>, the economist who later won the Nobel Prize, asked people a simple question. Imagine you won $15 in a lottery. How much would you have to get later for waiting to feel just as good as taking the $15 today? The typical answers were <strong>$20</strong> to wait one month, <strong>$50</strong> to wait one year and <strong>$100</strong> to wait ten years. Let’s put it a little bit in perspective:<br>One month: $20 ÷ $15 = <strong>1.33</strong>, so 33% more for waiting a single month<br>One year: $50 ÷ $15 = <strong>3.33</strong><br>Ten years: $100 ÷ $15 = <strong>6.67</strong>",
+      "When Thaler turned those answers into yearly interest rates, it came to about <strong>345%</strong> a year for the one-month wait, <strong>120%</strong> for the one-year wait and <strong>19%</strong> for the ten-year wait (yes, you read that right, 345). In my article about saving at eighteen I used 7% a year as my example, and even that already looked generous. So the same people are calm about ten years and desperate about four weeks. <u>We are patient about the far future and terribly impatient about the next few weeks</u> - and the next few weeks are the only place where anything actually happens.",
+      "Now the December version, with my own numbers, which are my assumptions, not a measurement. Let’s say my plan for 2027 is 30 minutes of reading a day, and I decide it today, but I start “from January”:<br>December: 31 days × 30 minutes = <strong>930 minutes</strong>, so 15.5 hours<br>At 20 pages an hour: 15.5 × 20 = <strong>310 pages</strong><br>That is about one whole book, given away to future me, the same person who, if I am honest, has never once shown up on time.",
+      "Thirdly, and this is the counter-case I have to be fair to. Not all impatience is a mistake. The future is uncertain - a promise of $20 in a month is only worth something if the promise is still there in a month, and for a lot of people “later” really is less sure than “now”. Wanting it today is not always weakness, sometimes it is experience. And the good news is that the research did not stop at the problem. In 2002, <strong>Dan Ariely</strong> and <strong>Klaus Wertenbroch</strong> published a paper called “Procrastination, Deadlines, and Performance: Self-Control by Precommitment”. Students who were allowed to choose their own deadlines for their papers did set deadlines before the end of the course, even though missing them would cost them points - they did not trust future them either. But in another experiment, the people who got evenly spaced deadlines from somebody else did better than the ones who chose their own. <u>We know we are present-biased, we just underestimate how much.</u>",
+      "So here is what I am going to try, because reading about this and then starting in January would be funny. I will not write my plan for next year as a plan for future me. The first 30 minutes of reading happen this week, not on the 1st of January, and I will tell one friend my dates, so that the deadline does not belong only to me.",
+      "For today, that will be all. My personal opinion? I like this idea, because it explains why my lists are always so good and my weeks are not. But I have to be honest about two things. First, Thaler’s question was about imaginary money, nobody actually got $15 or $100, and a snack in an experiment is not the same as a big life decision, so I do not think a few studies explain everything about how we choose. Second, “present bias” can easily become another excuse - “it is not me, it is my brain” - and a name does not do the work for you. And to be fair to future me, sometimes he really is better, because he knows things I do not know yet. What I take from it is smaller: <strong>a plan is only as good as the first step it asks from me today</strong>.",
+      "In the end, I hope you enjoyed this article and I will leave you with the line that started all of this. Peace!",
+      "“Today’s me makes the promises. Tomorrow’s me has to keep them.”"
+    ]
+  },
   {
     "number": "22",
     "slug": "the-money-is-already-gone",
@@ -706,7 +732,7 @@ export const about = {
   // 'writing' tracks the category and date of the most recent post — update
   // it whenever a new post is published.
   facts: [
-    ['writing', 'opinions · 26 Nov 2026'],
+    ['writing', 'opinions · 1 Dec 2026'],
     ['based', 'Book, Life, Thoughts'],
     ['day job', 'Student'],
     ['email', 'contact.alexander.slusharencu@gmail.com']
