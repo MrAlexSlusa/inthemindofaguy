@@ -519,5 +519,17 @@
     "publishedAt": "2026-12-02T20:18:52.953Z",
     "url": "https://mralexslusa.github.io/inthemindofaguy/opinions/the-price-is-not-the-gift/",
     "commit": "548524052406ca08a260b7cb6091ff9d3a2d0a69"
+  },
+  {
+    "id": "2026-12-04-gift-money-is-still-money",
+    "date": "2026-12-04",
+    "slug": "gift-money-is-still-money",
+    "title": "Gift money is still money.",
+    "section": "opinions",
+    "threadId": "1a24001496eedc53",
+    "messageId": "1a24001496eedc53",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-04-gift-money-is-still-money.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
