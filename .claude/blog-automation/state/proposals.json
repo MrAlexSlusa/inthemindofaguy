@@ -450,8 +450,9 @@
     "threadId": "1a21bf52696d567d",
     "messageId": "1a21bf52696d567d",
     "draftPath": ".claude/blog-automation/drafts/2026-11-27-new-becomes-normal.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-04T08:17:22.000Z"
   },
   {
     "id": "2026-11-28-the-less-i-knew-the-surer-i-was",
