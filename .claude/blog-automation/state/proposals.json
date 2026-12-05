@@ -463,8 +463,9 @@
     "threadId": "1a2211aa46806b3c",
     "messageId": "1a2211aa46806b3c",
     "draftPath": ".claude/blog-automation/drafts/2026-11-28-the-less-i-knew-the-surer-i-was.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-05T15:06:09.194Z"
   },
   {
     "id": "2026-11-29-more-options-fewer-choices",
