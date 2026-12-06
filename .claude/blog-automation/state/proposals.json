@@ -545,5 +545,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-05-the-song-is-only-in-my-head.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-06-the-reward-changes-the-reason",
+    "date": "2026-12-06",
+    "slug": "the-reward-changes-the-reason",
+    "title": "The reward changes the reason.",
+    "section": "opinions",
+    "threadId": "1a24a4e2702764f4",
+    "messageId": "1a24a4e2702764f4",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-06-the-reward-changes-the-reason.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
