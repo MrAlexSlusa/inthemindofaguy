@@ -476,8 +476,9 @@
     "threadId": "1a22641ceb4e06dc",
     "messageId": "1a22641ceb4e06dc",
     "draftPath": ".claude/blog-automation/drafts/2026-11-29-more-options-fewer-choices.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-06T08:33:29.273Z"
   },
   {
     "id": "2026-11-30-the-last-stamps-go-faster",
