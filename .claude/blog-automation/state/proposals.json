@@ -570,5 +570,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-07-unfinished-things-stay-loud.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-08-eight-people-pull-like-four",
+    "date": "2026-12-08",
+    "slug": "eight-people-pull-like-four",
+    "title": "Eight people pull like four.",
+    "section": "opinions",
+    "threadId": "1a2549ac35022840",
+    "messageId": "1a2549ac35022840",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-08-eight-people-pull-like-four.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
