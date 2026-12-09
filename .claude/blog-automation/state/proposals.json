@@ -582,5 +582,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-08-eight-people-pull-like-four.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-09-the-work-fills-the-time",
+    "date": "2026-12-09",
+    "slug": "the-work-fills-the-time",
+    "title": "The work fills the time.",
+    "section": "opinions",
+    "threadId": "1a259c11bfab5bd7",
+    "messageId": "1a259c11bfab5bd7",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-09-the-work-fills-the-time.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
