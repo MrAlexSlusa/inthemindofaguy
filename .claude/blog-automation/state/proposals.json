@@ -594,5 +594,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-09-the-work-fills-the-time.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-10-the-first-win-keeps-winning",
+    "date": "2026-12-10",
+    "slug": "the-first-win-keeps-winning",
+    "title": "The first win keeps winning.",
+    "section": "opinions",
+    "threadId": "1a25ee729a183b0b",
+    "messageId": "1a25ee729a183b0b",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-10-the-first-win-keeps-winning.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
