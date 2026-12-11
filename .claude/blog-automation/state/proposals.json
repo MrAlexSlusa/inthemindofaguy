@@ -606,5 +606,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-10-the-first-win-keeps-winning.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-11-i-knew-it-all-along",
+    "date": "2026-12-11",
+    "slug": "i-knew-it-all-along",
+    "title": "I knew it all along.",
+    "section": "opinions",
+    "threadId": "1a2640e1bc09bcc7",
+    "messageId": "1a2640e1bc09bcc7",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-11-i-knew-it-all-along.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
