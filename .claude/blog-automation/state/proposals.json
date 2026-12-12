@@ -618,5 +618,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-11-i-knew-it-all-along.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-12-familiar-feels-like-good",
+    "date": "2026-12-12",
+    "slug": "familiar-feels-like-good",
+    "title": "Familiar feels like good.",
+    "section": "opinions",
+    "threadId": "1a2692f97a4c5b44",
+    "messageId": "1a2692f97a4c5b44",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-12-familiar-feels-like-good.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
