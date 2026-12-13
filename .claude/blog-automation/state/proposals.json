@@ -630,5 +630,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-12-familiar-feels-like-good.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-13-a-bad-day-is-not-a-bad-person",
+    "date": "2026-12-13",
+    "slug": "a-bad-day-is-not-a-bad-person",
+    "title": "A bad day is not a bad person.",
+    "section": "opinions",
+    "threadId": "1a26e562172ba295",
+    "messageId": "1a26e562172ba295",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-13-a-bad-day-is-not-a-bad-person.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
