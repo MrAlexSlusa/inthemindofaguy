@@ -48,6 +48,12 @@ export const home = {
   // deliberate: { date, title, meta, href }.
   latest: [
     {
+      date: '4 Dec 2026',
+      title: 'Gift money is still money',
+      meta: 'opinions · money, mental accounting',
+      href: '/opinions/gift-money-is-still-money/'
+    },
+    {
       date: '2 Dec 2026',
       title: 'The price is not the gift',
       meta: 'opinions · money, gifts',
@@ -58,12 +64,6 @@ export const home = {
       title: 'Future me always picks the fruit',
       meta: 'opinions · time, choices',
       href: '/opinions/future-me-always-picks-the-fruit/'
-    },
-    {
-      date: '26 Nov 2026',
-      title: 'The money is already gone',
-      meta: 'opinions · money, sunk costs',
-      href: '/opinions/the-money-is-already-gone/'
     }
   ],
   // Set to { quote, attribution } to bring back the purple pinned card.
@@ -82,6 +82,32 @@ export const opinionsIndex = {
 //          inverted?, body: [paragraphs] }
 // Newest first. `inverted: true` puts the essay on the dark purple band.
 export const opinions = [
+  {
+    "number": "25",
+    "slug": "gift-money-is-still-money",
+    "title": "Gift money is still money.",
+    "titleHtml": "Gift money is <span class=\"mark\">still money</span>.",
+    "dek": "88% would buy a theatre ticket after losing $10 in cash, only 46% after losing a $10 ticket. Why we keep money in invisible jars, and what the jars cost.",
+    "date": "dec 2026",
+    "readTime": "6 min read",
+    "eyebrow": "25 · dec 2026 · 6 min",
+    "inverted": false,
+    "body": [
+      "“Money does not remember where it came from. Only I do.”",
+      "Have you ever asked yourself why the €50 you get in a Christmas card feels lighter than the €50 you worked for? Today is Friday, the 4th of December, there are 21 days left until Christmas, and in a few weeks a lot of us will open an envelope from a grandmother, an aunt or a godfather. And I know what usually happens with that money in my case - it is gone before New Year. So the question is: <strong>if a euro is a euro, why do we treat some euros like they are worth less?</strong> Let’s start from the beginning.",
+      "The thing I want to look at has a name in economics, <strong>mental accounting</strong>. The name comes from <strong>Richard Thaler</strong>, the economist from my article about future me. The idea is simple: we do not keep our money in one pile, we keep it in invisible jars in our head - fun money, savings, gift money, “money I found”. In my last article I wrote that the price is not the gift. Today I want to look at the other side of the envelope: <u>the gift money is still money</u>, even if it does not feel like it.",
+      "Firstly, let’s split the idea in two, the way I like to do. “Mental” and “accounting”. “Accounting” is the boring part - every euro goes in a category. “Mental” means that nobody actually wrote these categories down. We made them up, and most of the time we do not know they are there. And the problem is that money is what economists call <strong>fungible</strong> - any euro can replace any other euro. A euro from a birthday card pays the same bus ticket as a euro from a student job. The jars are real only in our head, but <u>the decisions we make because of them are very real</u>.",
+      "Secondly, let’s look at the experiment that made this famous, because I failed it myself. In 1981, <strong>Amos Tversky</strong> and <strong>Daniel Kahneman</strong> published a paper in Science called “The Framing of Decisions and the Psychology of Choice”. They asked people to imagine that they had decided to see a play, and the ticket costs $10. In the first version, when you arrive at the theatre, you find out that you lost a $10 bill. Would you still pay $10 for a ticket? Out of 183 people, <strong>88%</strong> said yes. In the second version, you already bought the ticket for $10, and when you arrive you find out that you lost the ticket. Would you pay $10 for another one? Out of 200 people, only <strong>46%</strong> said yes.",
+      "Let’s put it a little bit in perspective, with the numbers in the open:<br>Lost the $10 bill, buy a ticket: $10 lost + $10 ticket = <strong>$20</strong> gone, one play<br>Lost the ticket, buy another: $10 lost + $10 ticket = <strong>$20</strong> gone, one play<br>The two lines are exactly the same. And still the answer went from 88% to 46%, a difference of 42 points. Their explanation is that the lost ticket goes into the same jar as the play, so in your head the play now costs $20, which feels too expensive. The lost bill goes into another jar, “bad luck”, so the play still costs $10. <u>Nothing changed in the wallet, only the label.</u>",
+      "Now the December version, with my own numbers, which are my assumptions, not a measurement. Let’s say I get <strong>€150</strong> in Christmas cards, and let’s say a student job pays <strong>€8</strong> an hour:<br>€150 ÷ €8 = <strong>18.75 hours</strong>, so 18 hours and 45 minutes of work<br>If somebody told me “you can have this jacket, but first you work almost 19 hours for it”, I would think very carefully. When the same €150 comes in an envelope, I spend it in one afternoon, because gift money is “for fun”. It is the same 18.75 hours. Only the jar is different.",
+      "And the jars can cost more than an afternoon. Let’s say I have <strong>€500</strong> in a savings account at 2% a year, because that is “the emergency money” and I do not touch it. And at the same time I bought a phone on credit and I still owe <strong>€500</strong> on it, at 15% a year. Again, only an example:<br>What the savings earn in a year: €500 × 2% = <strong>€10</strong><br>What the debt costs in a year: €500 × 15% = <strong>€75</strong><br>So keeping both, instead of paying the debt with the savings, costs me about <strong>€65</strong> a year, only to keep two jars separate (yes, you read that right, I pay €65 for a feeling).",
+      "Thirdly, and this is the counter-case I have to be fair to. The jars are not always a mistake - sometimes they are the whole point. Thaler himself, the person who named the idea, says that mental accounts can help with self-control. If I put money in a jar called “not for spending”, I spend less of it. And the €500 of emergency money is not stupid either - if the laptop breaks in February, it matters that the money is still there. There is also a more dangerous version of the jars. In 1990, Richard Thaler and <strong>Eric Johnson</strong> published a paper called “Gambling with the House Money and Trying to Break Even”, and found that people are more willing to take a risk right after a gain, as if the money they just won is not really theirs yet. The same envelope from grandma, only in a casino.",
+      "So here is what I am going to try this year, because an article like this is worth nothing if it ends only in agreement. When the Christmas money comes, before I spend any of it, I will translate it into hours, the same way I did above. Not to feel guilty, but to see the price. Then I will decide as if it came from my own work - some for fun, some for later. If the fun part is still the biggest, that is fine, as long as I chose it and the jar did not choose it for me.",
+      "For today, that will be all. My personal opinion? I like this idea a lot, because it explains things I did without understanding why. But I do not completely agree that the jars are only a bug. A lot of people who are good with money use exactly these jars on purpose, and “every euro is the same euro” is true on paper but not always useful in real life. Also, the theatre study is a question on paper, not real people at a real theatre, and maybe in real life we would think a little bit more. What I take from it is smaller: <strong>use the jars, but know that you are the one who made them</strong>.",
+      "In the end, I hope you enjoyed this article and I will leave you with the line that started all of this. Peace!",
+      "“Money does not remember where it came from. Only I do.”"
+    ]
+  },
   {
     "number": "24",
     "slug": "the-price-is-not-the-gift",
@@ -758,7 +784,7 @@ export const about = {
   // 'writing' tracks the category and date of the most recent post — update
   // it whenever a new post is published.
   facts: [
-    ['writing', 'opinions · 2 Dec 2026'],
+    ['writing', 'opinions · 4 Dec 2026'],
     ['based', 'Book, Life, Thoughts'],
     ['day job', 'Student'],
     ['email', 'contact.alexander.slusharencu@gmail.com']
