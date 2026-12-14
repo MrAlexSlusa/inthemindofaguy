@@ -647,5 +647,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-13-a-bad-day-is-not-a-bad-person.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-14-easy-to-remember-feels-common",
+    "date": "2026-12-14",
+    "slug": "easy-to-remember-feels-common",
+    "title": "Easy to remember feels common.",
+    "section": "opinions",
+    "threadId": "1a2737bf0dcf8add",
+    "messageId": "1a2737bf0dcf8add",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-14-easy-to-remember-feels-common.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
