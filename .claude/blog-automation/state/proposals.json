@@ -659,5 +659,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-14-easy-to-remember-feels-common.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-15-the-best-day-is-hard-to-repeat",
+    "date": "2026-12-15",
+    "slug": "the-best-day-is-hard-to-repeat",
+    "title": "The best day is hard to repeat.",
+    "section": "opinions",
+    "threadId": "1a278a293aac41c3",
+    "messageId": "1a278a293aac41c3",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-15-the-best-day-is-hard-to-repeat.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
