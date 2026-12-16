@@ -671,5 +671,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-15-the-best-day-is-hard-to-repeat.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-16-i-only-ask-questions-that-say-yes",
+    "date": "2026-12-16",
+    "slug": "i-only-ask-questions-that-say-yes",
+    "title": "I only ask questions that say yes.",
+    "section": "opinions",
+    "threadId": "1a27dc863d3c41bb",
+    "messageId": "1a27dc863d3c41bb",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-16-i-only-ask-questions-that-say-yes.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
