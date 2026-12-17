@@ -683,5 +683,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-16-i-only-ask-questions-that-say-yes.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-17-somebody-else-will-do-it",
+    "date": "2026-12-17",
+    "slug": "somebody-else-will-do-it",
+    "title": "Somebody else will do it.",
+    "section": "opinions",
+    "threadId": "1a282effd0f29914",
+    "messageId": "1a282effd0f29914",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-17-somebody-else-will-do-it.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
