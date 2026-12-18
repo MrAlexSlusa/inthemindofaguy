@@ -695,5 +695,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-17-somebody-else-will-do-it.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-18-tapping-does-not-hurt",
+    "date": "2026-12-18",
+    "slug": "tapping-does-not-hurt",
+    "title": "Tapping does not hurt.",
+    "section": "opinions",
+    "threadId": "1a28816364e540b5",
+    "messageId": "1a28816364e540b5",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-18-tapping-does-not-hurt.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
