@@ -707,5 +707,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-18-tapping-does-not-hurt.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-19-the-room-answers-first",
+    "date": "2026-12-19",
+    "slug": "the-room-answers-first",
+    "title": "The room answers first.",
+    "section": "opinions",
+    "threadId": "1a28d3be4bdc7f23",
+    "messageId": "1a28d3be4bdc7f23",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-19-the-room-answers-first.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
