@@ -719,5 +719,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-19-the-room-answers-first.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-20-the-card-asks-for-a-card",
+    "date": "2026-12-20",
+    "slug": "the-card-asks-for-a-card",
+    "title": "The card asks for a card.",
+    "section": "opinions",
+    "threadId": "1a29262ae608c683",
+    "messageId": "1a29262ae608c683",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-20-the-card-asks-for-a-card.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
