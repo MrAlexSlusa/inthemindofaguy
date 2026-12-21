@@ -731,5 +731,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-20-the-card-asks-for-a-card.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-21-the-weather-is-not-my-year",
+    "date": "2026-12-21",
+    "slug": "the-weather-is-not-my-year",
+    "title": "The weather is not my year.",
+    "section": "opinions",
+    "threadId": "1a29789455053bd8",
+    "messageId": "1a29789455053bd8",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-21-the-weather-is-not-my-year.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
