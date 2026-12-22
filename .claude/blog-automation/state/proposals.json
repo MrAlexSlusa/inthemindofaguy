@@ -573,8 +573,9 @@
     "threadId": "1a24f7380cc5ce87",
     "messageId": "1a24f7380cc5ce87",
     "draftPath": ".claude/blog-automation/drafts/2026-12-07-unfinished-things-stay-loud.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.556Z"
   },
   {
     "id": "2026-12-08-eight-people-pull-like-four",
@@ -597,8 +598,9 @@
     "threadId": "1a259c11bfab5bd7",
     "messageId": "1a259c11bfab5bd7",
     "draftPath": ".claude/blog-automation/drafts/2026-12-09-the-work-fills-the-time.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.563Z"
   },
   {
     "id": "2026-12-10-the-first-win-keeps-winning",
@@ -609,8 +611,9 @@
     "threadId": "1a25ee729a183b0b",
     "messageId": "1a25ee729a183b0b",
     "draftPath": ".claude/blog-automation/drafts/2026-12-10-the-first-win-keeps-winning.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.563Z"
   },
   {
     "id": "2026-12-11-i-knew-it-all-along",
@@ -621,8 +624,9 @@
     "threadId": "1a2640e1bc09bcc7",
     "messageId": "1a2640e1bc09bcc7",
     "draftPath": ".claude/blog-automation/drafts/2026-12-11-i-knew-it-all-along.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.563Z"
   },
   {
     "id": "2026-12-12-familiar-feels-like-good",
@@ -633,8 +637,9 @@
     "threadId": "1a2692f97a4c5b44",
     "messageId": "1a2692f97a4c5b44",
     "draftPath": ".claude/blog-automation/drafts/2026-12-12-familiar-feels-like-good.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.563Z"
   },
   {
     "id": "2026-12-13-a-bad-day-is-not-a-bad-person",
@@ -645,8 +650,9 @@
     "threadId": "1a26e562172ba295",
     "messageId": "1a26e562172ba295",
     "draftPath": ".claude/blog-automation/drafts/2026-12-13-a-bad-day-is-not-a-bad-person.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.563Z"
   },
   {
     "id": "2026-12-14-easy-to-remember-feels-common",
@@ -657,8 +663,9 @@
     "threadId": "1a2737bf0dcf8add",
     "messageId": "1a2737bf0dcf8add",
     "draftPath": ".claude/blog-automation/drafts/2026-12-14-easy-to-remember-feels-common.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.563Z"
   },
   {
     "id": "2026-12-15-the-best-day-is-hard-to-repeat",
@@ -669,8 +676,9 @@
     "threadId": "1a278a293aac41c3",
     "messageId": "1a278a293aac41c3",
     "draftPath": ".claude/blog-automation/drafts/2026-12-15-the-best-day-is-hard-to-repeat.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "expired",
+    "revisions": 0,
+    "expiredAt": "2026-12-22T20:54:10.563Z"
   },
   {
     "id": "2026-12-16-i-only-ask-questions-that-say-yes",

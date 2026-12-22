@@ -48,6 +48,12 @@ export const home = {
   // deliberate: { date, title, meta, href }.
   latest: [
     {
+      date: '5 Dec 2026',
+      title: 'The song is only in my head',
+      meta: 'opinions · knowledge, explaining',
+      href: '/opinions/the-song-is-only-in-my-head/'
+    },
+    {
       date: '4 Dec 2026',
       title: 'Gift money is still money',
       meta: 'opinions · money, mental accounting',
@@ -58,12 +64,6 @@ export const home = {
       title: 'The price is not the gift',
       meta: 'opinions · money, gifts',
       href: '/opinions/the-price-is-not-the-gift/'
-    },
-    {
-      date: '1 Dec 2026',
-      title: 'Future me always picks the fruit',
-      meta: 'opinions · time, choices',
-      href: '/opinions/future-me-always-picks-the-fruit/'
     }
   ],
   // Set to { quote, attribution } to bring back the purple pinned card.
@@ -82,6 +82,32 @@ export const opinionsIndex = {
 //          inverted?, body: [paragraphs] }
 // Newest first. `inverted: true` puts the essay on the dark purple band.
 export const opinions = [
+  {
+    "number": "26",
+    "slug": "the-song-is-only-in-my-head",
+    "title": "The song is only in my head.",
+    "titleHtml": "The song is <span class=\"mark\">only in my head</span>.",
+    "dek": "Tappers expected listeners to name half of their songs. Listeners named 3 out of 120. Why the better you know something, the worse you can be at explaining it.",
+    "date": "dec 2026",
+    "readTime": "6 min read",
+    "eyebrow": "26 · dec 2026 · 6 min",
+    "inverted": false,
+    "body": [
+      "“I can hear the song. You can only hear the table.”",
+      "Have you ever explained something to a friend, watched them nod the whole time, and then realised five minutes later that they understood nothing? Today is Saturday, the 5th of December, the end of the semester is getting closer, and this is the time of the year when my friends and I start explaining things to each other - “look, it is easy”. And every time I hear myself say “it is easy”, a small question comes after it: easy for whom? So the question is: <strong>why is the thing I understand best so often the thing I explain worst?</strong> Let’s start from the beginning.",
+      "The thing I want to look at has a name, the <strong>curse of knowledge</strong>, and the name comes from three economists, <strong>Colin Camerer</strong>, <strong>George Loewenstein</strong> and <strong>Martin Weber</strong>, in a paper from 1989 in the Journal of Political Economy. The idea is simple and a bit annoying: once you know something, you cannot really imagine what it was like not to know it. I met the other side of this in my article “Writing in public changes the reading”, where the people who expected to explain a text learned it better. Today I want to look at the opposite direction - why knowing something well can make you worse at explaining it.",
+      "Firstly, let’s split the title in two, the way I like to do. “The song” and “only in my head”. It comes from a study by <strong>Elizabeth Newton</strong>, who was a graduate student at Stanford in 1990. She put people in pairs. One person was the “tapper” - they picked a very well-known song, like “Happy Birthday”, and tapped its rhythm on a table with their finger. The other person was the “listener”, and they had to guess the song. “The song” is what the tapper has - the whole melody, the words, everything, playing in their head while they tap. “Only in my head” is the problem, because none of that reaches the other side of the table. <u>The tapper hears a song, the listener hears a table.</u>",
+      "Secondly, let’s look at the numbers, because this is where it becomes almost funny. Before the listeners answered, the tappers were asked to predict how many of their songs would be guessed. They said about <strong>half</strong>. Then the listeners actually guessed. Let’s put it a little bit in perspective:<br>Songs tapped: <strong>120</strong><br>Songs guessed: <strong>3</strong>, so 3 ÷ 120 = <strong>2.5%</strong><br>Songs the tappers expected to be guessed: 120 × 50% = <strong>60</strong>",
+      "60 expected and 3 real. That means the tappers expected <strong>20 times more</strong> than what actually happened (yes, you read that right, 20). And the important part is that the tappers were not bad at tapping. The rhythm was probably right. The problem was that they could not turn off the melody in their head, so the knocks sounded obvious to them, and they could not imagine how meaningless the same knocks sounded to somebody without it. <u>The mistake was not in the tapping, it was in the guess about the other person.</u>",
+      "Now let’s bring it to my desk. When I finally understand a maths exercise, every step looks obvious, because I already know where it is going. Step three feels like nothing, so I skip it when I explain it. But my friend does not have the melody - they only hear the knocks, step two and then suddenly step four. And here is the uncomfortable part: <strong>the better I know something, the more steps feel obvious, and the more steps I skip</strong>. This explains something I always found strange in school - the best student in the class is not always the best person to ask, and the teacher who knows the most is not always the one you understand.",
+      "Thirdly, the question I really wanted answered: can you get rid of it? This is where the 1989 paper comes back. In their experiments, the people who had more information could not ignore it, even when ignoring it was exactly what they needed to do to earn more money. And when the economists put them in a market, where mistakes cost them, the curse became smaller - by about <strong>half</strong>, in their own words - but it did not disappear. So even with money on the line, half of the curse stayed. <u>Knowing more is not something you can switch off when it becomes inconvenient.</u>",
+      "But I have to be fair, because this is not the whole story. The tapping study is a PhD dissertation from 1990, not a big experiment repeated many times, and it became famous mostly because <strong>Chip</strong> and <strong>Dan Heath</strong> told it in their book “Made to Stick” in 2007. Since then it has been repeated in so many talks that it sounds more certain than one study can be. And tapping a song with one finger is an extreme situation - in real life we have words, examples, faces, and the other person can ask questions. Also, the curse is the price of knowing something, and knowing is still better than not knowing. The listeners could not have tapped the songs either.",
+      "So here is what I am going to try, because an article like this is worth nothing if it ends only in agreement. When I explain something to a friend this month, I will stop saying “it is easy”, because that sentence is only true for me. And at the end, instead of asking “did you understand?” - which everybody answers with “yes” - I will ask them to explain it back to me in their own words. If they cannot, that is not their ears. That is my tapping.",
+      "For today, that will be all. My personal opinion? I like this idea, because it is very humbling - it says that being smart about something does not make you good at sharing it, and those are two different skills. But I do not enjoy how easily it can be used the other way around. Sometimes the explanation was clear and the other person was simply on the phone, and “the curse of knowledge” can become an excuse for not listening, the same way it can become an excuse for not explaining. And I have to admit that half of this article is built on one dissertation that I cannot even read myself. What I take from it is smaller: <strong>if they did not understand, I should check my tapping before I blame their ears</strong>.",
+      "In the end, I hope you enjoyed this article and I will leave you with the line that started all of this. Peace!",
+      "“I can hear the song. You can only hear the table.”"
+    ]
+  },
   {
     "number": "25",
     "slug": "gift-money-is-still-money",
@@ -784,7 +810,7 @@ export const about = {
   // 'writing' tracks the category and date of the most recent post — update
   // it whenever a new post is published.
   facts: [
-    ['writing', 'opinions · 4 Dec 2026'],
+    ['writing', 'opinions · 5 Dec 2026'],
     ['based', 'Book, Life, Thoughts'],
     ['day job', 'Student'],
     ['email', 'contact.alexander.slusharencu@gmail.com']
