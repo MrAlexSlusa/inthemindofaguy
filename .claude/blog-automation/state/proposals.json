@@ -743,5 +743,17 @@
     "draftPath": ".claude/blog-automation/drafts/2026-12-21-the-weather-is-not-my-year.json",
     "status": "pending",
     "revisions": 0
+  },
+  {
+    "id": "2026-12-22-the-number-i-picked-is-not-luckier",
+    "date": "2026-12-22",
+    "slug": "the-number-i-picked-is-not-luckier",
+    "title": "The number I picked is not luckier.",
+    "section": "opinions",
+    "threadId": "1a29cafa0cc2e2a8",
+    "messageId": "1a29cafa0cc2e2a8",
+    "draftPath": ".claude/blog-automation/drafts/2026-12-22-the-number-i-picked-is-not-luckier.json",
+    "status": "pending",
+    "revisions": 0
   }
 ]
