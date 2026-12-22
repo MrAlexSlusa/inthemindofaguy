@@ -549,8 +549,11 @@
     "threadId": "1a24526ed9301e96",
     "messageId": "1a24526ed9301e96",
     "draftPath": ".claude/blog-automation/drafts/2026-12-05-the-song-is-only-in-my-head.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "published",
+    "revisions": 0,
+    "publishedAt": "2026-12-22T20:55:21.730Z",
+    "url": "https://mralexslusa.github.io/inthemindofaguy/opinions/the-song-is-only-in-my-head/",
+    "commit": "276b4bd25fe1771225dc0e69127b65de64bdec73"
   },
   {
     "id": "2026-12-06-the-reward-changes-the-reason",
