@@ -564,8 +564,12 @@
     "threadId": "1a24a4e2702764f4",
     "messageId": "1a24a4e2702764f4",
     "draftPath": ".claude/blog-automation/drafts/2026-12-06-the-reward-changes-the-reason.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "published",
+    "revisions": 0,
+    "approvedReply": "da",
+    "publishedAt": "2026-12-23T10:14:51.497Z",
+    "url": "https://mralexslusa.github.io/inthemindofaguy/opinions/the-reward-changes-the-reason/",
+    "commit": "471049977e22df6503202ee044e7bfc5e428c642"
   },
   {
     "id": "2026-12-07-unfinished-things-stay-loud",
