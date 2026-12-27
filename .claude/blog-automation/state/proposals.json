@@ -593,8 +593,12 @@
     "threadId": "1a2549ac35022840",
     "messageId": "1a2549ac35022840",
     "draftPath": ".claude/blog-automation/drafts/2026-12-08-eight-people-pull-like-four.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "published",
+    "revisions": 0,
+    "approvedReply": "da",
+    "publishedAt": "2026-12-27T22:30:07.546Z",
+    "url": "https://mralexslusa.github.io/inthemindofaguy/opinions/eight-people-pull-like-four/",
+    "commit": "710b375e1d424b233d0ad049c923bfb862762992"
   },
   {
     "id": "2026-12-09-the-work-fills-the-time",
@@ -708,7 +712,7 @@
     "threadId": "1a282effd0f29914",
     "messageId": "1a282effd0f29914",
     "draftPath": ".claude/blog-automation/drafts/2026-12-17-somebody-else-will-do-it.json",
-    "status": "pending",
+    "status": "expired",
     "revisions": 0
   },
   {
@@ -720,7 +724,7 @@
     "threadId": "1a28816364e540b5",
     "messageId": "1a28816364e540b5",
     "draftPath": ".claude/blog-automation/drafts/2026-12-18-tapping-does-not-hurt.json",
-    "status": "pending",
+    "status": "expired",
     "revisions": 0
   },
   {
@@ -732,7 +736,7 @@
     "threadId": "1a28d3be4bdc7f23",
     "messageId": "1a28d3be4bdc7f23",
     "draftPath": ".claude/blog-automation/drafts/2026-12-19-the-room-answers-first.json",
-    "status": "pending",
+    "status": "expired",
     "revisions": 0
   },
   {
@@ -744,7 +748,7 @@
     "threadId": "1a29262ae608c683",
     "messageId": "1a29262ae608c683",
     "draftPath": ".claude/blog-automation/drafts/2026-12-20-the-card-asks-for-a-card.json",
-    "status": "pending",
+    "status": "expired",
     "revisions": 0
   },
   {
