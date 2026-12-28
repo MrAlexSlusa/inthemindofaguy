@@ -48,6 +48,12 @@ export const home = {
   // deliberate: { date, title, meta, href }.
   latest: [
     {
+      date: '16 Dec 2026',
+      title: 'I only ask questions that say yes',
+      meta: 'opinions · beliefs, evidence',
+      href: '/opinions/i-only-ask-questions-that-say-yes/'
+    },
+    {
       date: '8 Dec 2026',
       title: 'Eight people pull like four',
       meta: 'opinions · groups, effort',
@@ -58,12 +64,6 @@ export const home = {
       title: 'The reward changes the reason',
       meta: 'opinions · rewards, motivation',
       href: '/opinions/the-reward-changes-the-reason/'
-    },
-    {
-      date: '5 Dec 2026',
-      title: 'The song is only in my head',
-      meta: 'opinions · knowledge, explaining',
-      href: '/opinions/the-song-is-only-in-my-head/'
     }
   ],
   // Set to { quote, attribution } to bring back the purple pinned card.
@@ -82,6 +82,32 @@ export const opinionsIndex = {
 //          inverted?, body: [paragraphs] }
 // Newest first. `inverted: true` puts the essay on the dark purple band.
 export const opinions = [
+  {
+    "number": "29",
+    "slug": "i-only-ask-questions-that-say-yes",
+    "title": "I only ask questions that say yes.",
+    "titleHtml": "I only ask questions that <span class=\"mark\">say yes</span>.",
+    "dek": "Only 6 of 29 people found the rule behind 2, 4, 6 at the first try. Why we test our ideas only where they can pass, and what the test that can fail is worth.",
+    "date": "dec 2026",
+    "readTime": "5 min read",
+    "eyebrow": "29 · dec 2026 · 5 min",
+    "inverted": false,
+    "body": [
+      "“If every test I run says yes, maybe I am not testing anything.”",
+      "Have you ever asked yourself how many times this year you checked something only to hear that you were right? Today is Wednesday, the 16th of December, there are 9 days left until Christmas, and soon a lot of us will sit at a big table with family and have the same arguments as last year. Everybody will leave the table more sure than when they sat down. So the question is: when I “check” what I believe, am I looking for the answer, or am I looking for a yes? Let’s start from the beginning.",
+      "The thing I want to look at is called <strong>confirmation bias</strong>. The experiment that started it was run in 1960 by <strong>Peter Wason</strong>, a British psychologist at University College London, in a paper with a very honest title: “On the Failure to Eliminate Hypotheses in a Conceptual Task”. The idea is simple: <u>we test our ideas in the places where they can only pass</u>.",
+      "Firstly, let’s split the name in two, the way I like to do. “Confirmation” and “bias”. “Confirmation” is not the problem - looking for evidence that you are right is normal, everybody does it. “Bias” is the part that matters. It means we do it in only one direction. We look for the yes, and we almost never go looking for the no, even when the no is the only thing that would actually tell us something new.",
+      "Secondly, let’s look at the experiment, because I failed it the first time I read about it. Wason told people that the three numbers <strong>2, 4, 6</strong> follow a rule, and their job was to find the rule. They could write any three numbers they wanted and he would tell them “yes, that follows the rule” or “no, it does not”. When they were really sure, they could announce the rule. Most people thought “numbers that go up by two” and tested 8, 10, 12. Yes. Then 20, 22, 24. Yes. Then 100, 102, 104. Yes again. So they announced it, and it was wrong. The real rule was only <strong>“three numbers in increasing order”</strong>.",
+      "Out of 29 people, only 6 announced the correct rule without a wrong announcement before it. 13 were wrong once, 9 were wrong two times or more, and 1 never reached a conclusion at all:<br>6 ÷ 29 = <strong>20.7%</strong> right the first time<br>(13 + 9 + 1) ÷ 29 = 23 ÷ 29 = <strong>79.3%</strong> wrong at least once<br>Four out of five people. And the problem was not that they were bad at maths. The problem was that every number they tried was chosen to fit what they already believed.",
+      "Let’s put it a little bit in perspective. Take only the numbers from 1 to 10. How many ways are there to choose three of them in increasing order? 10 × 9 × 8 ÷ (3 × 2 × 1) = <strong>120</strong>. And how many of those go up by exactly two? 1, 3, 5 up to 6, 8, 10, which makes <strong>6</strong>. So my rule covers 6 out of 120, only <strong>5%</strong> of what the real rule accepts. If I only test inside my 5%, the answer will always be yes, and I will never learn that the other 95% exist. One single try like 1, 2, 3, a test I expect to fail, would have told me more than a hundred tests I expect to pass. <u>A yes I already expected teaches me nothing.</u>",
+      "Thirdly, it does not stop at numbers. In 1979, <strong>Charles Lord, Lee Ross and Mark Lepper</strong> at Stanford took 48 students who already had strong opinions about the death penalty, some for it and some against it. Every student read the same two studies, made up for the experiment: one that seemed to show the death penalty works, and one that seemed to show it does not. Same information for everybody. And both sides rated the study that agreed with them as the more convincing one, and found the problems in the other one. In the end, both sides said they had become even more sure of what they believed before. <u>The same evidence pushed people further apart.</u> Which is exactly what will happen at the Christmas table.",
+      "But I have to be fair, because this is not the whole story. In 1987, <strong>Joshua Klayman and Young-Won Ha</strong> argued that looking for a yes is not always stupid - very often it is a good strategy, and the 2, 4, 6 task is special because the real rule is much wider than the one people guess. In a lot of real situations, testing where you expect to be right works fine. And in 1993, <strong>Miller and his colleagues</strong> tried the death penalty experiment again. When people were asked if their opinion had changed, they said it had become stronger. But when their opinion was measured before and after, the polarization did not show up. So part of what the 1979 study found may be what people say about themselves, not how much their minds really moved.",
+      "So here is what I am going to try, because an article like this is worth nothing if it ends only in agreement. For the rest of the year, when I am sure about something, a subject I think I know for the exam, an argument at dinner, a habit I think works, I will ask myself one question: <strong>what would I expect to see if I was wrong?</strong> And then I will go and look for that, at least once, before I look for the yes.",
+      "For today, that will be all. My personal opinion? I like this idea a lot, because it explains why I can feel more and more sure while learning nothing new. But I don’t enjoy how easily it turns into a weapon. It is very easy to say “that is just your confirmation bias” to someone who disagrees with me, and never say it to myself. Also, Klayman and Ha are right that looking for a yes is often sensible, so the lesson is not “never trust a yes”. What I take from it is smaller: <u>the test that can fail is the one that counts</u>.",
+      "In the end, I hope you enjoyed this article and I will leave you with the line that started all of this. Peace!",
+      "“If every test I run says yes, maybe I am not testing anything.”"
+    ]
+  },
   {
     "number": "28",
     "slug": "eight-people-pull-like-four",
@@ -860,7 +886,7 @@ export const about = {
   // 'writing' tracks the category and date of the most recent post — update
   // it whenever a new post is published.
   facts: [
-    ['writing', 'opinions · 8 Dec 2026'],
+    ['writing', 'opinions · 16 Dec 2026'],
     ['based', 'Book, Life, Thoughts'],
     ['day job', 'Student'],
     ['email', 'contact.alexander.slusharencu@gmail.com']
