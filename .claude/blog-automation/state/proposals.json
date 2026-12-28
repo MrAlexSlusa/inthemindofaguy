@@ -700,8 +700,12 @@
     "threadId": "1a27dc863d3c41bb",
     "messageId": "1a27dc863d3c41bb",
     "draftPath": ".claude/blog-automation/drafts/2026-12-16-i-only-ask-questions-that-say-yes.json",
-    "status": "pending",
-    "revisions": 0
+    "status": "published",
+    "revisions": 0,
+    "approvedReply": "da",
+    "publishedAt": "2026-12-28T08:18:56.622Z",
+    "url": "https://mralexslusa.github.io/inthemindofaguy/opinions/i-only-ask-questions-that-say-yes/",
+    "commit": "4dfee3a97fb0eebdcca5e8581a922e61cdd229e5"
   },
   {
     "id": "2026-12-17-somebody-else-will-do-it",
@@ -760,7 +764,7 @@
     "threadId": "1a29789455053bd8",
     "messageId": "1a29789455053bd8",
     "draftPath": ".claude/blog-automation/drafts/2026-12-21-the-weather-is-not-my-year.json",
-    "status": "pending",
+    "status": "expired",
     "revisions": 0
   },
   {
